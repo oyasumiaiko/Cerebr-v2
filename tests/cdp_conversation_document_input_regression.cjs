@@ -282,8 +282,8 @@ async function main() {
       result.profileDir = profileDir;
       context = await launchFixedSidebarContext({
         chromium,
-        chromePath: chromeExecutable,
-        userDataDir: profileDir,
+        executablePath: chromeExecutable,
+        profileDir,
         headless: runHeadless
       });
     }
